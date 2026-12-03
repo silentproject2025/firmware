@@ -43,7 +43,6 @@ jobs:
           - { env: "CYD-2432W328R-or-S024R",          family: "ESP32",}
           - { env: "CYD-3248S035R",                   family: "ESP32",}
           - { env: "CYD-3248S035C",                   family: "ESP32",}
-          - { env: "accretion-phone",                   family: "ESP32-S3",}
           - { env: "ES3C28P",                         family: "ESP32-S3",}
           - { env: "LAUNCHER_CYD-2432W328R-or-S024R", family: "ESP32",}
           - { env: "LAUNCHER_CYD-2432S028",           family: "ESP32",}
@@ -68,6 +67,7 @@ jobs:
           - { env: "lilygo-t-lora-pager",             family: "ESP32-S3",}
           - { env: "smoochiee-board",                 family: "ESP32-S3",}
           - { env: "S3_supermini_madara",             family: "ESP32-S3",}
+          - { env: "aether",                          family: "ESP32-S3",}
           - { env: "seeedstudio-xiao-esp32s3",        family: "ESP32-S3",}
           - { env: "Phantom_S024R",                   family: "ESP32",}
           - { env: "LAUNCHER_Phantom_S024R",          family: "ESP32",}
